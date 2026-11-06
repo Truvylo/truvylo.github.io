@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Truvylo Social Bot</title>
+  <meta name="description" content="Truvylo Social Bot helps authorized Truvylo administrators connect TikTok and manage product video publishing workflows." />
+  <style>
+    :root{--bg:#0f1115;--card:#171a21;--muted:#a7afbd;--text:#f5f7fb;--accent:#ff3158;--line:#2a2f3a;--max:1080px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,#0c0e12 0%,#12151b 100%);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:auto;padding:0 24px}
+    header{border-bottom:1px solid var(--line);background:rgba(15,17,21,.92);position:sticky;top:0;backdrop-filter:blur(10px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;min-height:72px}.brand{font-weight:800;font-size:20px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+    .hero{padding:92px 0 70px;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+    h1{font-size:56px;line-height:1.05;margin:0 0 20px;letter-spacing:-1.5px}.lead{font-size:20px;color:var(--muted);max-width:700px}
+    .cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 20px;border-radius:10px;border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+    .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}.panel h3{margin-top:0}.status{display:inline-flex;align-items:center;gap:8px;color:#c8ffd4;font-size:14px}.dot{width:9px;height:9px;border-radius:999px;background:#41d66d;display:inline-block}
+    section{padding:72px 0;border-top:1px solid var(--line)}h2{font-size:34px;margin:0 0 18px}.muted{color:var(--muted)}
+    .grid,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}.card h3{margin:0 0 8px;font-size:18px}
+    .step-num{width:34px;height:34px;border-radius:10px;background:#252a34;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
+    footer{padding:36px 0;color:var(--muted);font-size:14px}.footerlinks{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:64px}h1{font-size:42px}.grid,.steps{grid-template-columns:1fr}.navlinks{display:none}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">Truvylo <span>Social Bot</span></div><nav class="navlinks"><a href="#about">About</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></nav></div></header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>Publish Truvylo product content to TikTok.</h1>
+      <p class="lead">Truvylo Social Bot is a web-based content management tool used by authorized Truvylo administrators to connect the official TikTok account and manage product video publishing workflows.</p>
+      <div class="cta"><a class="btn primary" href="https://truvylo.myshopify.com/" target="_blank" rel="noopener">Visit Truvylo Store</a><a class="btn" href="privacy.html">Privacy Policy</a></div>
+    </div>
+    <aside class="panel"><div class="status"><span class="dot"></span> Service information page</div><h3>What the app does</h3><p class="muted">The app allows an authorized Truvylo administrator to authenticate with TikTok, upload approved product videos, and publish or submit content through TikTok's Content Posting API.</p></aside>
+  </div>
+  <section id="about"><div class="wrap"><h2>Built for Truvylo's ecommerce content workflow</h2><p class="muted">Truvylo Social Bot supports the management of official ecommerce content created for Truvylo products. It is designed to streamline the process of preparing and sending approved marketing videos to the Truvylo TikTok account.</p><div class="grid"><div class="card"><h3>Authorized TikTok connection</h3><p class="muted">Login Kit is used so an authorized account administrator can securely connect the official TikTok account.</p></div><div class="card"><h3>Video upload</h3><p class="muted">Approved ecommerce videos can be uploaded through TikTok's Content Posting API for the connected account.</p></div><div class="card"><h3>Publishing workflow</h3><p class="muted">The app helps the Truvylo team manage the submission and publication of product marketing content.</p></div></div></div></section>
+  <section id="how"><div class="wrap"><h2>How it works</h2><div class="steps"><div class="card"><div class="step-num">1</div><h3>Connect TikTok</h3><p class="muted">An authorized administrator signs in using TikTok Login Kit.</p></div><div class="card"><div class="step-num">2</div><h3>Select approved content</h3><p class="muted">The administrator selects a product video prepared for Truvylo marketing.</p></div><div class="card"><div class="step-num">3</div><h3>Send to TikTok</h3><p class="muted">The content is uploaded or submitted to the connected TikTok account using the Content Posting API.</p></div></div></div></section>
+  <section id="privacy"><div class="wrap"><h2>Privacy and account control</h2><p class="muted">Truvylo Social Bot only uses TikTok permissions required for authentication and content publishing. The app does not access unrelated TikTok accounts. Only authorized Truvylo administrators can initiate account connection and publishing actions.</p><div class="cta"><a class="btn" href="privacy.html">Read Privacy Policy</a><a class="btn" href="terms.html">Read Terms of Service</a></div></div></section>
+</main>
+<footer><div class="wrap"><strong>Truvylo Social Bot</strong><div>Official content management tool for Truvylo ecommerce publishing workflows.</div><div class="footerlinks"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://truvylo.myshopify.com/" target="_blank" rel="noopener">Truvylo Store</a></div></div></footer>
+</body>
+</html>
